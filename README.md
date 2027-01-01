@@ -1,5 +1,11 @@
 # FieldWatt — renewable trades job feed
 
+> **Shut down (Jan 1, 2027).** fieldwatt.com shows a blank page at every address, the form
+> handlers in `api/` are removed, and the scheduled workflows were stopped on Nov 24, 2026.
+> To bring the site back: restore `api/` and `vercel.json` from the commit before the
+> shutdown, run `python scripts/build.py` (or the nightly-feed workflow by hand), and put
+> the schedules back in `.github/workflows/`.
+
 Static site generated nightly from the Adzuna API (same pattern as Firmwarely).
 
 - `scripts/fetch_jobs.py` — pulls jobs from Adzuna → `data/jobs.json` (needs ADZUNA_APP_ID / ADZUNA_APP_KEY)
